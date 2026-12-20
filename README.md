@@ -1,12 +1,14 @@
 ### Hi, I'm Yamuna R 👋
-**Senior AI Engineer** specializing in **Production RAG, Hybrid Information Retrieval, Embedding Fine-Tuning, and Autonomous LLM Agents**.
 
-- 🔭 **Currently:** Leading AI search & retrieval architecture for an ~800K-product B2B e-commerce platform (BM25 + fine-tuned BGE-M3 + RRF, sub-10ms two-tier caching, and offline nDCG/MRR evaluation gates).
-- 🤖 **Agentic Stack:** Building production tool-calling agents and developer workflows with **Anthropic Claude (MCP Servers, Custom Skills, Claude Code)** and **Strands Agents SDK**.
-- ⚙️ **Core Tech:** Python, PyTorch, Hugging Face, FlagEmbedding, OpenSearch, FastAPI, Redis, AWS (SageMaker, ECS, Batch), GCP Cloud Run.
+**Senior AI Engineer** working on **e-commerce search and retrieval, embedding fine-tuning, and agentic AI applications**.
+
+- 🔎 **Search & Retrieval:** Developing core search and retrieval capabilities for a production B2B e-commerce platform, including BM25 + dense BGE-M3 retrieval, sparse signals, Reciprocal Rank Fusion (RRF), query understanding, and product-catalog indexing.
+- 🧠 **Model & Evaluation:** Built embedding fine-tuning and offline relevance-evaluation workflows for production search improvements and separate proof-of-concept work.
+- 🤖 **Agentic AI:** Built a Strands Agents-based Shopping Assistant backend with tool calling, session/context handling, and response orchestration; deployed to GCP Cloud Run pre-production behind a feature flag.
+- ⚙️ **Technologies:** Python, PyTorch, Hugging Face, OpenSearch, Redis, AWS SageMaker/ECS/Batch, GCP Cloud Run, Strands Agents SDK.
 - 📫 **Connect:** [LinkedIn](https://linkedin.com/in/yamuna-r-5b0a1722b) | [Email](mailto:yamuna07022002@gmail.com)
 
 #### Featured Repositories
-1. **[`hybrid-rag-eval-bench`](https://github.com/yamuna0702/hybrid-rag-eval-bench)** — Benchmarking BM25, dense/sparse retrieval, and Reciprocal Rank Fusion (RRF) with automated `nDCG@10`, `MRR@10`, and `Recall@10` release gates.
-2. **[`mcp-search-evaluator`](https://github.com/yamuna0702/mcp-search-evaluator)** — Custom Model Context Protocol (MCP) server and Claude Code Skills for automated RAG debugging and relevance auditing.
-3. **[`agentic-commerce-assistant`](https://github.com/yamuna0702/agentic-commerce-assistant)** — Multi-tool shopping assistant with structured outputs, tool-call budgets, conversation memory, and per-session cost tracking.
+1. **[hybrid-rag-eval-bench](https://github.com/yamuna0702/hybrid-rag-eval-bench)** — Example benchmark for hybrid retrieval and offline relevance evaluation.
+2. **[mcp-search-evaluator](https://github.com/yamuna0702/mcp-search-evaluator)** — MCP server and Claude Code skill for search-quality diagnostics and evaluation workflows.
+3. **[agentic-commerce-assistant](https://github.com/yamuna0702/agentic-commerce-assistant)** — Reference implementation of a tool-calling commerce assistant.
